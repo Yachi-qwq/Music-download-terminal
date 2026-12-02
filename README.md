@@ -37,6 +37,8 @@ in the desktop interface.
 - Python 3.10 or newer.
 - FFmpeg installed and available on `PATH`. The application uses it for MP3
   audio extraction.
+- A JavaScript runtime is recommended for YouTube downloads. Deno is supported
+  directly by the application.
 - Python packages listed in [`requirements.txt`](requirements.txt).
 
 ## Setup
@@ -51,6 +53,9 @@ py -m venv .venv
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+The requirements install `yt-dlp` with its default extras, including
+`yt-dlp-ejs`, for YouTube JavaScript challenge support.
 
 Install FFmpeg separately (https://ffmpeg.org/download.html), then make sure both `ffmpeg` and `ffprobe` are
 available on `PATH`. To check:
